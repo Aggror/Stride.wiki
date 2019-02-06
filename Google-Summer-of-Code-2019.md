@@ -45,6 +45,8 @@ There are quite a few improvements that could be done:
 * Asset HDD reloading (if something changes on HDD)
 * Better Roslyn integration (the code is still in transition from old Xenko projects to VS projects, there is still various rewrite/improvements to finish)
 
+GitHub issue: https://github.com/xenko3d/xenko/issues/178
+
 ### In-editor preview and editing
 
 Currently, user needs to compile and start its game after any asset edit.
