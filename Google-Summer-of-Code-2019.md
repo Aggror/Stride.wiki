@@ -54,6 +54,8 @@ Currently, user needs to compile and start its game after any asset edit.
 We would like to streamline the process by making the game running inside the editor (can still be out of process, or even possibly remote).
 Also, we would like to be able to edit various properties of the live game using the editor, and possibly copy them back to design-time assets.
 
+GitHub issue: https://github.com/xenko3d/xenko/issues/333
+
 ## Engine
 
 ### Entity Component System improvements
