@@ -38,24 +38,6 @@ It would be good to finish to design and implement this feature.
 
 GitHub issue: https://github.com/xenko3d/xenko/issues/19
 
-### Cross-platform editor (Avalonia?)
-
-Currently, Xenko GameStudio is built on top of WPF.
-This is going to be problematic if we want to make the editor cross-platform (macOS & Linux).
-
-First, we will need to take a quick look and agree on a framework to switch to (Avalonia might be a good candidate since it is close to WPF, but other options might be considered).
-Then we can prototype a few things and start to move parts of the editor to this new framework.
-
-GitHub issue: https://github.com/xenko3d/xenko/issues/8
-
-### Remove managed C++ code from editor
-
-Another part that will be necessary to make Xenko cross-platform is its asset pipeline.
-Currently, some specific parts of it are written in Managed C++, more specifically the part importing meshes (using [Assimp](http://www.assimp.org/) and [FBX SDK](https://www.autodesk.com/developer-network/platform-technologies/fbx-sdk-2019-0)).
-We want to rewrite this code to be portable on other platforms using C++ and C#.
-
-GitHub issue: https://github.com/xenko3d/xenko/issues/360
-
 ## Engine
 
 ### Entity Component System improvements
@@ -88,3 +70,23 @@ GitHub issue: https://github.com/xenko3d/xenko/issues/106
 
 There quite a bunch of rendering techniques/effects in Xenko. However, we need help to improve the existing ones and add new ones.
 We could either point you toward some specific techniques we would like to get added/improved, but feel free to come up with your own proposals.
+
+## Cross-platform
+
+### Cross-platform editor (Avalonia?)
+
+Currently, Xenko GameStudio is built on top of WPF.
+This is going to be problematic if we want to make the editor cross-platform (macOS & Linux).
+
+First, we will need to take a quick look and agree on a framework to switch to (Avalonia might be a good candidate since it is close to WPF, but other options might be considered).
+Then we can prototype a few things and start to move parts of the editor to this new framework.
+
+GitHub issue: https://github.com/xenko3d/xenko/issues/8
+
+### Remove managed C++ code from editor
+
+Another part that will be necessary to make Xenko cross-platform is its asset pipeline.
+Currently, some specific parts of it are written in Managed C++, more specifically the part importing meshes (using [Assimp](http://www.assimp.org/) and [FBX SDK](https://www.autodesk.com/developer-network/platform-technologies/fbx-sdk-2019-0)).
+We want to rewrite this code to be portable on other platforms using C++ and C#.
+
+GitHub issue: https://github.com/xenko3d/xenko/issues/360
