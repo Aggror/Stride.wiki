@@ -4,33 +4,6 @@ Please use this list as an inspiration, and feel free to come up with your own i
 
 ## Editor
 
-### Cross-platform editor (Avalonia?)
-
-Currently, Xenko GameStudio is built on top of WPF.
-This is going to be problematic if we want to make the editor cross-platform (macOS & Linux).
-
-First, we will need to take a quick look and agree on a framework to switch to (Avalonia might be a good candidate since it is close to WPF, but other options might be considered).
-Then we can prototype a few things and start to move parts of the editor to this new framework.
-
-GitHub issue: https://github.com/xenko3d/xenko/issues/8
-
-### Remove managed C++ code from editor
-
-Another part that will be necessary to make Xenko cross-platform is its asset pipeline.
-Currently, some specific parts of it are written in Managed C++, more specifically the part importing meshes (using [Assimp](http://www.assimp.org/) and [FBX SDK](https://www.autodesk.com/developer-network/platform-technologies/fbx-sdk-2019-0)).
-We want to rewrite this code to be portable on other platforms using C++ and C#.
-
-GitHub issue: https://github.com/xenko3d/xenko/issues/360
-
-### Visual Scripting
-
-Xenko already contain an (non-relased) prototype for Visual Scripting (think Unreal blueprints).
-It highly leverage Roslyn (Microsoft opensource C# compiler API) to emit code, report errors and allow user to write custom code blocks easily.
-
-It would be good to finish to design and implement this feature.
-
-GitHub issue: https://github.com/xenko3d/xenko/issues/19
-
 ### Terrain editor & renderer
 
 Xenko could have much more use case if it came out of the box with a powerful terrain editor, renderer and physics integration.
@@ -55,6 +28,33 @@ We would like to streamline the process by making the game running inside the ed
 Also, we would like to be able to edit various properties of the live game using the editor, and possibly copy them back to design-time assets.
 
 GitHub issue: https://github.com/xenko3d/xenko/issues/333
+
+### Visual Scripting
+
+Xenko already contain an (non-relased) prototype for Visual Scripting (think Unreal blueprints).
+It highly leverage Roslyn (Microsoft opensource C# compiler API) to emit code, report errors and allow user to write custom code blocks easily.
+
+It would be good to finish to design and implement this feature.
+
+GitHub issue: https://github.com/xenko3d/xenko/issues/19
+
+### Cross-platform editor (Avalonia?)
+
+Currently, Xenko GameStudio is built on top of WPF.
+This is going to be problematic if we want to make the editor cross-platform (macOS & Linux).
+
+First, we will need to take a quick look and agree on a framework to switch to (Avalonia might be a good candidate since it is close to WPF, but other options might be considered).
+Then we can prototype a few things and start to move parts of the editor to this new framework.
+
+GitHub issue: https://github.com/xenko3d/xenko/issues/8
+
+### Remove managed C++ code from editor
+
+Another part that will be necessary to make Xenko cross-platform is its asset pipeline.
+Currently, some specific parts of it are written in Managed C++, more specifically the part importing meshes (using [Assimp](http://www.assimp.org/) and [FBX SDK](https://www.autodesk.com/developer-network/platform-technologies/fbx-sdk-2019-0)).
+We want to rewrite this code to be portable on other platforms using C++ and C#.
+
+GitHub issue: https://github.com/xenko3d/xenko/issues/360
 
 ## Engine
 
