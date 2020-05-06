@@ -15,8 +15,8 @@ This repository provides a consolidated list of user-created, community-driven p
 * [XenkoByteSized](https://github.com/profan/XenkoByteSized) - Various Procedural Renderings
 * [ShaderExplorerForXenko](https://github.com/tebjan/Xenko.ShaderExplorer/releases)
 * [FlowingWater](https://github.com/TomGroner/XenkoFlowingWater)
-* [Voxelization](https://github.com/WhyPenguins/XenkoVoxelGI)
-* [XenkoVoxelExample](https://github.com/jason-wilmans/XenkoVoxelExample)
+* [VoxelGIPrototype](https://github.com/WhyPenguins/XenkoVoxelGI) - VXGI inspired Global Illumination shaders (merged as of Stride v4beta2)
+* [XenkoVoxelExample](https://github.com/jason-wilmans/XenkoVoxelExample) - minecraft like voxel brick world
 * [CustomRootRenderer](https://github.com/tebjan/Xenko.CustomRootRenderFeature) - Render custom shaders correctly into a scene
 * [XenkoFogOfWarShader](https://github.com/devjarmo/XenkoFogOfWarShader) - Moba/Platformer FogOfWar Shader
 * [XenkoFogOfWarPlus](https://github.com/devjarmo/XenkoFogOfWarPlus) - Moba/Platformer/RTS FogOfWar System (no LoS)
