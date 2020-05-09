@@ -2,11 +2,8 @@ Welcome to the Stride wiki!
 
 **Need help with Stride??**
 
-Check out [Stride Community Resources](https://stride3d.net/community/). 
-
-**Working with Stride??**
-
-Add your project to [[StrideCommunityProjects]]
+* Check out [Stride Community Resources](https://stride3d.net/community/). 
+* check out the [[StrideCommunityProjects]] examples (and add your own!). 
 
 **Do you want to contribute to Stride development?**
 
