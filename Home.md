@@ -1,5 +1,9 @@
 Welcome to the Stride wiki!
 
+**Need help with Stride??**
+
+Check out [Stride Community Resources](https://stride3d.net/community/). 
+
 **Working with Stride??**
 
 Add your project to [[StrideCommunityProjects]]
