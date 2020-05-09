@@ -2,5 +2,5 @@ Welcome to the Stride wiki!
 
 **Do you want to contribute to Stride development?**
 1. Whether you are a developer, designer, artist or writer, you are always free to create Pull Requests or add issues to the Stride github project.
-2. Optionally: you can join the public [public Stride Freedcamp project](https://freedcamp.com/Xenko_YO2/XenkoManagementT_3sf/todos/) which we use to keep track of all sorts of tasks that people are working on. If you want to join, please send a [private message using the Stride forum](https://forums.stride.com/u/Aggror/). All you need to do is provide your email address and the areas of contributing you are interested in. We will have a quick chat to get you up to speed if you so desire.
-3. Once you are added to the Freedcamp project you will get notified about possible tasks and contributor meetings. You will also be added to the [Users and Area of contributions overview](https://docs.google.com/spreadsheets/d/1NhGO85E8dAr3YauyI15gnH2VjS4eGu03CVk913emK4s/edit?usp=sharing). 
+
+
