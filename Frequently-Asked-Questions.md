@@ -1,6 +1,8 @@
-**Getting Started Questions**
+# Getting Started Questions
 
 * [How to create a mesh in code?](https://gamedev.stackexchange.com/questions/182379/how-to-create-a-mesh-in-code)
+
+# Detailed Stride Engine Questions
 
 **C# has a garabage collector, how is that fast?!?!?**
 
