@@ -10,3 +10,8 @@ If there is a decent amount of dynamic data which must be relatively long lived 
 One of the larger performance gaps is non-iteration array indexing, because C#'s memory safety requires bounds individual array access. In C++, there is no bounds checking, and array access is free to read the wrong memory, or write off the end of the array. The 
 
 > Note: There are low-to-no-pause garbage collectors (like [C4 by Azul Zing](https://www.azul.com/resources/azul-technology/azul-c4-garbage-collector/)), but so far they are targeted at server applications, not clients and games.
+
+
+**Have a Question about Stride?**
+
+Ask it on our [Q&A Tag on gamedev stackexchange](https://gamedev.stackexchange.com/questions/tagged/stride), and if something seems FAQ worthy, include it here.
