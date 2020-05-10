@@ -3,7 +3,7 @@
 
 The performance of executing C# code is, for most things, pretty close to C++ these days. Garbage Collection does not dramatically affect the speed at which C# code performs calculations. However, it does create periodic "stop-the-word" garbage collection pauses. 
 
-> Note: There are low-to-no-pause garbage collectors (like [C4 by Azul Zing](https://www.azul.com/resources/azul-technology/azul-c4-garbage-collector/)), but so far they are targeted at server applications, not clients and games. For an accessible deep-dive on GC Pauses, check out [Getting to Go: The Journey of Go's Garbage Collector - The Go Blog](https://blog.golang.org/ismmkeynote).
+> Note: There are low-to-no-pause garbage collectors, but so far they are targeted at server applications, not clients and games. See the Java [C4 GC by Azul Zing](https://www.azul.com/resources/azul-technology/azul-c4-garbage-collector/)) and the Google-Go low pause collector in [Getting to Go: The Journey of Go's Garbage Collector - The Go Blog](https://blog.golang.org/ismmkeynote).
 
 For some types of games, typically those with static levels, one can avoid GC pauses in any engine, by avoiding churn in relatively long-lived objects. 
 
