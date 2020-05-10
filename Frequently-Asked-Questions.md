@@ -12,7 +12,7 @@ The C# runtime has technology, like [Generational Garbage Collection](https://en
 
 If there is a decent amount of dynamic data which must be relatively long lived (on the order of minutes), this data will eventually trigger the dreaded "full heap stop-the-world GC". For example, a terrain streaming system for a very large world, will load terrain patches as a player walks around. Each patch lives long enough to make it into the old-generation-heap, but then gets released. Eventually this will fill up the old-generation and trigger a full-GC. One solution to this situation is to use reusable data-buffers for the terrain patch data. When a terrain patch goes out of scope, rather than releasing the buffer to the GC, the buffer is put back onto a free-list of available buffers to use for a new terrain patch. This is similar to the way kernels manage a reusable list of network data buffers. 
 
-One of the larger performance gaps is non-iteration array indexing, because C#'s memory safety requires bounds individual array access. In C++, there is no bounds checking, and array access is free to read the wrong memory, or write off the end of the array. The 
+While it's not related to the garbage collector, one of the larger performance gaps between C# and C++ is non-iteration array indexing, because C#'s memory safety requires bounds individual array access. In C++, there is no bounds checking, and array access is free to read the wrong memory, or write off the end of the array. The 
 
 > Note: There are low-to-no-pause garbage collectors (like [C4 by Azul Zing](https://www.azul.com/resources/azul-technology/azul-c4-garbage-collector/)), but so far they are targeted at server applications, not clients and games.
 
