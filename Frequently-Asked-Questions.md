@@ -16,6 +16,9 @@ While it's not related to the garbage collector, one of the larger performance g
 
 > Note: There are low-to-no-pause garbage collectors (like [C4 by Azul Zing](https://www.azul.com/resources/azul-technology/azul-c4-garbage-collector/)), but so far they are targeted at server applications, not clients and games.
 
+**I need to do some 3d math, but I'm so confused, help!**
+
+This writeup on [Coordinate Systems in 3D Computer Graphics - Google Slides](https://docs.google.com/presentation/d/14rxW-qZ0ZwDIppdc_4uGGYc_Fdm10NbYLMXOKGZ-BCg/edit#slide=id.g44db697d3_26) can help. 
 
 # More Questions? 
 
