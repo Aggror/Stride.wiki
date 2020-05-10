@@ -1,7 +1,7 @@
 # Getting Started Questions
 
 * [How to create a mesh in code?](https://gamedev.stackexchange.com/questions/182379/how-to-create-a-mesh-in-code)
-* [How does C# garbage collection affect Stride and my game?][StrideAndGarbageCollection]
+* [[StrideAndGarbageCollection How does C# garbage collection affect Stride and my game?]]
 
 # Detailed Stride Engine Questions
 
