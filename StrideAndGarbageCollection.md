@@ -3,7 +3,9 @@
 
 The performance of executing C# code is, for most things, pretty close to C++ these days. Garbage Collection does not dramatically affect the speed at which C# code performs calculations. However, it does create periodic "stop-the-word" garbage collection pauses. 
 
-If you want to write a game that never ever pauses, use an all C++ engine, and write all game code in C++, such as Unreal with all C++. If you want to have safe easy scripting, and maybe have occasional small pauses, use a C++ engine with garbage collected scripting and keep the heap very small - such as Unity C#, or perhaps Lua or V8 scripting in Unreal. However, these C++ engine codebases are either closed (like Unity) or hard to work work with (like Unreal). If you want to have an easy to work with, memory safe codebase, and great rapid development, then Stride may be the answer, though it might pause a little more. Though one can avoid GC pauses in any engine, by avoiding churning relatively long-lived objects. 
+For some types of games, typically those with static levels, one can avoid GC pauses in any engine, by avoiding churning relatively long-lived objects. 
+
+However, If you want to write a game that never ever pauses, use an all C++ engine, and write all game code in C++, such as Unreal with all C++. If you want to have safe easy scripting, and maybe have occasional small pauses, use a C++ engine with garbage collected scripting and keep the heap very small - such as Unity C#, or perhaps Lua or V8 scripting in Unreal. However, these C++ engine codebases are either closed (like Unity) or hard to work work with (like Unreal). If you want to have an easy to work with, memory safe codebase, and great rapid development, then Stride may be the answer, though it might pause a little more. 
 
 Perhaps the bigger performance of Stride using C# is the cost of memory safety. C++ will let you clobber memory by accessing past the end of an array. C# prevents this, but the cost is extra bounds checking. The best way to avoid this is to use loop iteration over arrays, so the C# runtime can hoist the bounds checking out of the loop body. 
 
