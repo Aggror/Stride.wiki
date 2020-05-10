@@ -17,6 +17,6 @@ While it's not related to the garbage collector, one of the larger performance g
 > Note: There are low-to-no-pause garbage collectors (like [C4 by Azul Zing](https://www.azul.com/resources/azul-technology/azul-c4-garbage-collector/)), but so far they are targeted at server applications, not clients and games.
 
 
-**Have a Question about Stride?**
+# More Questions? 
 
-Ask it on our [Q&A Tag on gamedev stackexchange](https://gamedev.stackexchange.com/questions/tagged/stride), and if something seems FAQ worthy, include it here.
+Ask on our [Q&A Tag on gamedev stackexchange](https://gamedev.stackexchange.com/questions/tagged/stride), and if something seems FAQ worthy, include it here.
