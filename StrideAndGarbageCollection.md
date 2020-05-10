@@ -11,7 +11,7 @@ Perhaps the bigger performance cost of Stride using C# is the cost of memory saf
 
 > Note: There are low-to-no-pause garbage collectors, but so far they are targeted at server applications, not clients and games. See the Java [C4 GC by Azul Zing](https://www.azul.com/resources/azul-technology/azul-c4-garbage-collector/) and the Google-Go low pause collector in [Getting to Go: The Journey of Go's Garbage Collector - The Go Blog](https://blog.golang.org/ismmkeynote). 
 > 
-> Also check out [Analysing Pause times in the .NET GC](https://mattwarren.org/2017/01/13/Analysing-Pause-times-in-the-.NET-GC/), this is for a server application, but much of the analysis is relevant to any application.
+> Also check out [Analysing Pause times in the .NET GC](https://mattwarren.org/2017/01/13/Analysing-Pause-times-in-the-.NET-GC/). This is for a server application, but much of the analysis is relevant to any application.
 
 **Wait what? Unity has Garbage Collection Pauses?**
 
