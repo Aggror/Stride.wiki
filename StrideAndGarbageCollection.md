@@ -9,7 +9,9 @@ However, If you want to write a game that never ever pauses, use an all C++ engi
 
 Perhaps the bigger performance cost of Stride using C# is the cost of memory safety. C++ will let you clobber memory by accessing past the end of an array. C# prevents this, but the cost is extra bounds checking. The best way to avoid this cost in C# code is to use loop iteration over arrays, so the C# runtime can hoist the bounds checking out of the loop body. 
 
-> Note: There are low-to-no-pause garbage collectors, but so far they are targeted at server applications, not clients and games. See the Java [C4 GC by Azul Zing](https://www.azul.com/resources/azul-technology/azul-c4-garbage-collector/) and the Google-Go low pause collector in [Getting to Go: The Journey of Go's Garbage Collector - The Go Blog](https://blog.golang.org/ismmkeynote). Also check out [Analysing Pause times in the .NET GC](https://mattwarren.org/2017/01/13/Analysing-Pause-times-in-the-.NET-GC/), this is for a server application, but much of the analysis is relevant to any application.
+> Note: There are low-to-no-pause garbage collectors, but so far they are targeted at server applications, not clients and games. See the Java [C4 GC by Azul Zing](https://www.azul.com/resources/azul-technology/azul-c4-garbage-collector/) and the Google-Go low pause collector in [Getting to Go: The Journey of Go's Garbage Collector - The Go Blog](https://blog.golang.org/ismmkeynote). 
+> 
+> Also check out [Analysing Pause times in the .NET GC](https://mattwarren.org/2017/01/13/Analysing-Pause-times-in-the-.NET-GC/), this is for a server application, but much of the analysis is relevant to any application.
 
 **Wait what? Unity has Garbage Collection Pauses?**
 
