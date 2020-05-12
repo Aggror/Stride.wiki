@@ -3,6 +3,8 @@ The Stride Visual Studio Plugin adds:
 * generates shader key files (`.sdsl.cs`) which create type definitions and ParameterKey values for the shader parameters
 * generates shader effect files (`.sdfx.cs`)
 
+Whenever you edit a shader file, the plug-in recompiles the C# key and effect files, so your C# code can reference elements necessary for your shader. 
+
 The code generation happens by looking at your game version 
 loading the Shader Compiler dependency in the game build, and running the shader compiler. 
 
