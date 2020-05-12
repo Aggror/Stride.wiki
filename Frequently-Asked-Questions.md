@@ -3,6 +3,7 @@
 * [How to create a mesh in code?](https://gamedev.stackexchange.com/questions/182379/how-to-create-a-mesh-in-code)
 * [[How to source debug Stride while working on a game?|SettingUpSourceDebugging]]
 * [[How does C# garbage collection affect Stride and my game?|StrideAndGarbageCollection]]
+* [[What does the Stride Visual Studio Plugin Do?|StrideVisualStudioPlugin]]
 
 # Detailed Stride Engine Questions
 
