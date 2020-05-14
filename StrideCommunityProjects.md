@@ -11,6 +11,9 @@ This repository provides a consolidated list of user-created, community-driven p
 ## Video Tutorials
 * [Xenko Basics](https://www.youtube.com/watch?v=JO9XusgPi8w&list=PLM8hj-JyVnYr-usNqX5aeXG0IwTY9FVge)
 
+## Entity Component
+* [Entity Processor Example](https://github.com/Basewq/XenkoProofOfConcepts/tree/master/EntityProcessorExample) - Custom Entity Component + Processor
+
 ## Rendering
 * [XenkoByteSized](https://github.com/profan/XenkoByteSized) - Various Procedural Renderings
 * [ShaderExplorerForXenko](https://github.com/tebjan/Xenko.ShaderExplorer/releases)
@@ -20,14 +23,10 @@ This repository provides a consolidated list of user-created, community-driven p
 * [CustomRootRenderer](https://github.com/tebjan/Xenko.CustomRootRenderFeature) - Render custom shaders correctly into a scene
 * [XenkoFogOfWarShader](https://github.com/devjarmo/XenkoFogOfWarShader) - Moba/Platformer FogOfWar Shader
 * [XenkoFogOfWarPlus](https://github.com/devjarmo/XenkoFogOfWarPlus) - Moba/Platformer/RTS FogOfWar System (no LoS)
-* [XenkoFogOfWarDirectional](https://github.com/devjarmo/XenkoFogOfWarDirectional) - Moba/Platformer FogOfWar System 
-* [XenkoProofOfConcepts](https://github.com/Basewq/XenkoProofOfConcepts) - Render Group Decal Experiments
-
-Directional
-* [Entity Processor Example](https://github.com/Basewq/XenkoProofOfConcepts)
-* [Object Info Render Target Example](https://github.com/Basewq/XenkoProofOfConcepts) - Renders object information onto a render target
-* [Screen Space Decal Example](https://github.com/Basewq/XenkoProofOfConcepts) - Screen space projected decal system
-* [Screen Space Decal Root Renderer Example](https://github.com/Basewq/XenkoProofOfConcepts) - Screen space projected decal system using RootRenderFeature
+* [XenkoFogOfWarDirectional](https://github.com/devjarmo/XenkoFogOfWarDirectional) - Moba/Platformer FogOfWar System Directional
+* [Object Info Render Target Example](https://github.com/Basewq/XenkoProofOfConcepts/tree/master/ObjectInfoRenderTargetExample) - Renders object information onto a render target
+* [Screen Space Decal Example](https://github.com/Basewq/XenkoProofOfConcepts/tree/master/ScreenSpaceDecalExample) - Screen space projected decal system
+* [Screen Space Decal Root Renderer Example](https://github.com/Basewq/XenkoProofOfConcepts/tree/master/ScreenSpaceDecalRootRendererExample) - Screen space projected decal system using RootRenderFeature
 
 ## Physics
 * [XenkoByteSized](https://github.com/profan/XenkoByteSized) - Vehicle Scene
