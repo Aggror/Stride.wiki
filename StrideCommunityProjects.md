@@ -37,6 +37,7 @@ This repository provides a consolidated list of user-created, community-driven p
 * [XenkoTerrain](https://github.com/TomGroner/XenkoTerrain)
 * [XenkoMCTerrain](https://github.com/SilentCLD/XenkoMCTerrain) - Marching Cubes Terrain
 * [XenkoHMTerrain](https://github.com/SilentCLD/XenkoHMTerrain) - Height Map Terrain
+* [StrideTerrain](https://github.com/johang88/StrideTerrain) - Height Map Terrain
 
 ## Camera
 * [XenkoByteSized](https://github.com/profan/XenkoByteSized) - Split Screen
