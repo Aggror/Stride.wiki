@@ -21,8 +21,8 @@ This repository provides a consolidated list of user-created, community-driven p
 * [VoxelGIPrototype](https://github.com/WhyPenguins/XenkoVoxelGI) - VXGI inspired Global Illumination shaders (merged as of Stride v4beta2)
 * [XenkoVoxelExample](https://github.com/jason-wilmans/XenkoVoxelExample) - minecraft like voxel brick world
 * [CustomRootRenderer](https://github.com/tebjan/Xenko.CustomRootRenderFeature) - Render custom shaders correctly into a scene
-* [StrideFogOfWarShader](https://github.com/devjarmo/StrideFogOfWarShader) - Moba/Platformer FogOfWar Shader
-* [StrideFogOfWarPlus](https://github.com/devjarmo/StrideFogOfWarPlus) - Moba/Platformer/RTS FogOfWar System (no LoS)
+* [StrideFogOfWarShader](https://github.com/herocrab/StrideFogOfWarShader) - Moba/Platformer FogOfWar Shader
+* [StrideFogOfWarPlus](https://github.com/herocrab/StrideFogOfWarPlus) - Moba/Platformer/RTS FogOfWar System (no LoS)
 * [Object Info Render Target Example](https://github.com/Basewq/XenkoProofOfConcepts/tree/master/ObjectInfoRenderTargetExample) - Renders object information onto a render target
 * [Screen Space Decal Example](https://github.com/Basewq/XenkoProofOfConcepts/tree/master/ScreenSpaceDecalExample) - Screen space projected decal system
 * [Screen Space Decal Root Renderer Example](https://github.com/Basewq/XenkoProofOfConcepts/tree/master/ScreenSpaceDecalRootRendererExample) - Screen space projected decal system using RootRenderFeature
@@ -41,7 +41,7 @@ This repository provides a consolidated list of user-created, community-driven p
 
 ## Camera
 * [XenkoByteSized](https://github.com/profan/XenkoByteSized) - Split Screen
-* [StrideCameraController](https://github.com/devjarmo/StrideCameraController) - Swapping Cameras/Resident Evil Style
+* [StrideCameraController](https://github.com/herocrab/StrideCameraController) - Swapping Cameras/Resident Evil Style
 
 ## Triggers
 * [XenkoByteSized](https://github.com/profan/XenkoByteSized) - Trigger Scene
