@@ -16,8 +16,8 @@ This repository provides a consolidated list of user-created, community-driven p
 
 ## Rendering
 * [XenkoByteSized](https://github.com/profan/XenkoByteSized) - Various Procedural Renderings
-* [ShaderExplorerForXenko](https://github.com/tebjan/Xenko.ShaderExplorer/releases)
-* [FlowingWater](https://github.com/TomGroner/XenkoFlowingWater)
+* [ShaderExplorerForXenko](https://github.com/tebjan/Xenko.ShaderExplorer/releases) - Explore Stride source shader implementations
+* [FlowingWater](https://github.com/TomGroner/XenkoFlowingWater) - Flowing water shader implementation
 * [VoxelGIPrototype](https://github.com/WhyPenguins/XenkoVoxelGI) - VXGI inspired Global Illumination shaders (merged as of Stride v4beta2)
 * [XenkoVoxelExample](https://github.com/jason-wilmans/XenkoVoxelExample) - minecraft like voxel brick world
 * [CustomRootRenderer](https://github.com/tebjan/Xenko.CustomRootRenderFeature) - Render custom shaders correctly into a scene
@@ -27,15 +27,16 @@ This repository provides a consolidated list of user-created, community-driven p
 * [Object Info Render Target Example](https://github.com/Basewq/XenkoProofOfConcepts/tree/master/ObjectInfoRenderTargetExample) - Renders object information onto a render target
 * [Screen Space Decal Example](https://github.com/Basewq/XenkoProofOfConcepts/tree/master/ScreenSpaceDecalExample) - Screen space projected decal system
 * [Screen Space Decal Root Renderer Example](https://github.com/Basewq/XenkoProofOfConcepts/tree/master/ScreenSpaceDecalRootRendererExample) - Screen space projected decal system using RootRenderFeature
-* [TR.Stride.Atmosphere](https://github.com/johang88/TR.Stride/tree/master/TR.Stride.Atmosphere) Implementation of UE4 atmosphere rendering
+* [TR.Stride.Atmosphere](https://github.com/johang88/TR.Stride/tree/master/TR.Stride.Atmosphere) - Implementation of UE4 atmosphere rendering
+* [StrideOutlineRenderer](https://github.com/herocrab/StrideOutlineRenderer) - Shader-like Soft Outline Rendering (Selector/Highlight)
 
 ## Physics
 * [XenkoByteSized](https://github.com/profan/XenkoByteSized) - Vehicle Scene
-* [XenkoRotatingSun](https://github.com/SuavePirate/Xenko.RotatingSun)
+* [XenkoRotatingSun](https://github.com/SuavePirate/Xenko.RotatingSun) - Rotating Sun
 
 ## Terrain
-* [XenkoByteSized](https://github.com/profan/XenkoByteSized) - SubdividedPlaneMesh
-* [XenkoTerrain](https://github.com/TomGroner/XenkoTerrain)
+* [XenkoByteSized](https://github.com/profan/XenkoByteSized) - Subdivided Plane Mesh
+* [XenkoTerrain](https://github.com/TomGroner/XenkoTerrain) - Mesh terrain implementation
 * [XenkoMCTerrain](https://github.com/SilentCLD/XenkoMCTerrain) - Marching Cubes Terrain
 * [XenkoHMTerrain](https://github.com/SilentCLD/XenkoHMTerrain) - Height Map Terrain
 * [StrideTerrain](https://github.com/johang88/StrideTerrain) - Height Map Terrain
@@ -53,11 +54,11 @@ This repository provides a consolidated list of user-created, community-driven p
 * [Clean UI with no Post FX in Game Studio and Game](https://github.com/herocrab/StrideCleanUI)
 
 ## Code Only
-* [CodeOnlySample](https://github.com/xen2/Xenko.CodeOnlySample)
-* [XenkoWindowFromCode](https://github.com/microdee/xenko-window-from-code)
+* [CodeOnlySample](https://github.com/xen2/Xenko.CodeOnlySample) - Sample project with code only
+* [XenkoWindowFromCode](https://github.com/microdee/xenko-window-from-code) - Launch a game window from code only
 
 ## Networking
-* [ClientServerSample](https://github.com/xen2/Xenko.ClientServerSample) - Headless server
+* [ClientServerSample](https://github.com/xen2/Xenko.ClientServerSample) - Headless server (Physics only, no game tick loop)
 
 ## Assets
 * [Loading additional asset databases](https://gist.github.com/aikixd/b0decb0cfc28bbdacb46d953691f76fd)
