@@ -14,6 +14,9 @@ This repository provides a consolidated list of user-created, community-driven p
 ## Entity Component
 * [Entity Processor Example](https://github.com/Basewq/XenkoProofOfConcepts/tree/master/EntityProcessorExample) - Custom Entity Component + Processor
 
+## Extensions
+* [StrideTools](https://dfkeenan.github.io/StrideToolkit/docs/) - Small NuGet package, which provides several useful extensions and utilites to make things a bit easier.
+
 ## Rendering
 * [XenkoByteSized](https://github.com/profan/XenkoByteSized) - Various Procedural Renderings
 * [ShaderExplorerForXenko](https://github.com/tebjan/Xenko.ShaderExplorer/releases) - Explore Stride source shader implementations
