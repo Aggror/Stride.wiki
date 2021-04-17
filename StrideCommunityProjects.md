@@ -31,7 +31,6 @@ This repository provides a consolidated list of user-created, community-driven p
 * [Screen Space Decal Example](https://github.com/Basewq/XenkoProofOfConcepts/tree/master/ScreenSpaceDecalExample) - Screen space projected decal system
 * [Screen Space Decal Root Renderer Example](https://github.com/Basewq/XenkoProofOfConcepts/tree/master/ScreenSpaceDecalRootRendererExample) - Screen space projected decal system using RootRenderFeature
 * [TR.Stride.Atmosphere](https://github.com/johang88/TR.Stride/tree/master/TR.Stride.Atmosphere) - Implementation of UE4 atmosphere rendering
-* [StrideOutlineRenderer](https://github.com/herocrab/StrideOutlineRenderer) - Shader-like soft outline rendering (Selector/Highlight)
 
 ## Physics
 * [XenkoByteSized](https://github.com/profan/XenkoByteSized) - Vehicle Scene
