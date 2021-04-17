@@ -24,7 +24,6 @@ This repository provides a consolidated list of user-created, community-driven p
 * [VoxelGIPrototype](https://github.com/WhyPenguins/XenkoVoxelGI) - VXGI inspired Global Illumination shaders (merged as of Stride v4beta2)
 * [XenkoVoxelExample](https://github.com/jason-wilmans/XenkoVoxelExample) - minecraft like voxel brick world
 * [CustomRootRenderer](https://github.com/tebjan/Xenko.CustomRootRenderFeature) - Render custom shaders correctly into a scene
-* [StrideFogOfWarShader](https://github.com/herocrab/StrideFogOfWarShader) - Moba/Platformer FogOfWar Shader
 * [StrideFogOfWarPlus](https://github.com/herocrab/StrideFogOfWarPlus) - Moba/Platformer/RTS FogOfWar System (no LoS)
 * [StrideLineOfSight](https://github.com/herocrab/StrideLineOfSight) - Line of Sight FogOfWar Proof of Concept
 * [Object Info Render Target Example](https://github.com/Basewq/XenkoProofOfConcepts/tree/master/ObjectInfoRenderTargetExample) - Renders object information onto a render target
