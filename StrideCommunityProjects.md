@@ -25,7 +25,7 @@ This repository provides a consolidated list of user-created, community-driven p
 * [XenkoVoxelExample](https://github.com/jason-wilmans/XenkoVoxelExample) - minecraft like voxel brick world
 * [CustomRootRenderer](https://github.com/tebjan/Xenko.CustomRootRenderFeature) - Render custom shaders correctly into a scene
 * [StrideFogOfWarPlus](https://github.com/herocrab/StrideFogOfWarPlus) - Moba/Platformer/RTS FogOfWar System (no LoS)
-* [StrideLineOfSight](https://github.com/herocrab/StrideLineOfSight) - Line of Sight FogOfWar Proof of Concept
+* [StrideTriplanarShader](https://github.com/herocrab/StrideTriplanarShader) - Triplanar Shader for Stride
 * [Object Info Render Target Example](https://github.com/Basewq/XenkoProofOfConcepts/tree/master/ObjectInfoRenderTargetExample) - Renders object information onto a render target
 * [Screen Space Decal Example](https://github.com/Basewq/XenkoProofOfConcepts/tree/master/ScreenSpaceDecalExample) - Screen space projected decal system
 * [Screen Space Decal Root Renderer Example](https://github.com/Basewq/XenkoProofOfConcepts/tree/master/ScreenSpaceDecalRootRendererExample) - Screen space projected decal system using RootRenderFeature
