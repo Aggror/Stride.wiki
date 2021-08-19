@@ -61,6 +61,7 @@ This repository provides a consolidated list of user-created, community-driven p
 
 ## Networking
 * [ClientServerSample](https://github.com/xen2/Xenko.ClientServerSample) - Headless server (Physics only, no game tick loop)
+* [Stride.Networking.Simple](https://github.com/manio143/Stride.Networking.Simple) - Asynchronous NetworkScript example for client-server communication
 
 ## Assets
 * [Loading additional asset databases](https://gist.github.com/aikixd/b0decb0cfc28bbdacb46d953691f76fd)
