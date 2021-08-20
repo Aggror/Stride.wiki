@@ -45,6 +45,7 @@ This repository provides a consolidated list of user-created, community-driven p
 
 ## Camera
 * [XenkoByteSized](https://github.com/profan/XenkoByteSized) - Split Screen
+* [Stride3dSplitScreen](https://github.com/spasarto/Stride3dSplitScreen) - Another Split Screen
 * [StrideCameraController](https://github.com/herocrab/StrideCameraController) - Swapping Cameras/Resident Evil Style
 
 ## Triggers
