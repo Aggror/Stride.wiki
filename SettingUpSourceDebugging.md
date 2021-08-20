@@ -18,7 +18,8 @@ One day it might be nice to support `.snupkg` or `.source.nupkg` files, so the b
 
 
 
-
+#Related Discussions:
+- https://github.com/stride3d/stride/discussions/1116
 
 
 
