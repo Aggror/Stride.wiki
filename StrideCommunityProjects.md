@@ -10,6 +10,8 @@ This repository provides a consolidated list of user-created, community-driven p
 
 ## Video Tutorials
 * [Xenko Basics](https://www.youtube.com/watch?v=JO9XusgPi8w&list=PLM8hj-JyVnYr-usNqX5aeXG0IwTY9FVge)
+* [CSharpBeginner Tutorial Series](https://www.youtube.com/playlist?list=PLRZx2y7uC8mNySUMfOQf-TLNVnnHkLfPi) Follow along while you go through the CSharpBeginner tutorial project.
+* [Tutorials by Manio143](https://www.youtube.com/playlist?list=PL3KxSbsaNqqvlio_mwy0CIMZcYQugcRIc)
 
 ## Entity Component
 * [Entity Processor Example](https://github.com/Basewq/XenkoProofOfConcepts/tree/master/EntityProcessorExample) - Custom Entity Component + Processor
