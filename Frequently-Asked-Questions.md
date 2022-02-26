@@ -13,4 +13,4 @@ This writeup on [Coordinate Systems in 3D Computer Graphics - Google Slides](htt
 
 # More Questions? 
 
-Ask on our [Q&A Tag on gamedev stackexchange](https://gamedev.stackexchange.com/questions/tagged/stride), and if something seems FAQ worthy, include it here.
+Ask in a [discussion thread](https://github.com/stride3d/stride/discussions), and if something seems FAQ worthy, include it here.
