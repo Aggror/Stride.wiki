@@ -75,6 +75,7 @@ This repository provides a consolidated list of user-created, community-driven p
 * [BlenderToXenkoAnimationSeparater](https://github.com/GutterLab/BlenderToXenkoAnimationSeparator)
 
 ## Games
+* [Distant Worlds 2](https://store.steampowered.com/app/1531540/Distant_Worlds_2) - Vast, pausable real-time 4X space strategy game
 * [Starbreach](https://github.com/xenko3d/Starbreach) - First/Third Person Shooter
 * [Rollerghoaster](https://aggror.com/blog/video-rollerghoaster-0.0.2-demo) - Race against online and local ghosts on procedural tracks
 * [FPS Infinite](https://store.steampowered.com/app/1256380/FPS_Infinite/) - Procedural FPS with VR support
