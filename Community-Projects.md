@@ -21,7 +21,7 @@ This repository provides a consolidated list of user-created, community-driven p
 
 ## Rendering
 * [XenkoByteSized](https://github.com/profan/XenkoByteSized) - Various Procedural Renderings
-* [ShaderExplorerForXenko](https://github.com/tebjan/Xenko.ShaderExplorer/releases) - Explore Stride source shader implementations
+* [ShaderExplorerForStride](https://github.com/tebjan/Stride.ShaderExplorer/releases) - Explore Stride source shader implementations
 * [FlowingWater](https://github.com/TomGroner/XenkoFlowingWater) - Flowing water shader implementation
 * [VoxelGIPrototype](https://github.com/WhyPenguins/XenkoVoxelGI) - VXGI inspired Global Illumination shaders (merged as of Stride v4beta2)
 * [XenkoVoxelExample](https://github.com/jason-wilmans/XenkoVoxelExample) - minecraft like voxel brick world
