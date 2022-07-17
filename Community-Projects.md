@@ -9,8 +9,7 @@ Welcome to the Stride-community-projects repository!
 This repository provides a consolidated list of user-created, community-driven projects for reference by those seeking to learn, work with, or integrate the Xenko game engine. These projects are in-addition to fantastic examples already included with the engine! If you'd like to add your project, please submit a PR with necessary updates to the README and details of what your project is and what examples it provides -or- ask around on the official [discord](https://discord.gg/bNYVKPC).
 
 ## Video Tutorials
-* [Xenko Basics](https://www.youtube.com/watch?v=JO9XusgPi8w&list=PLM8hj-JyVnYr-usNqX5aeXG0IwTY9FVge)
-* [CSharpBeginner Tutorial Series](https://www.youtube.com/playlist?list=PLRZx2y7uC8mNySUMfOQf-TLNVnnHkLfPi) Follow along while you go through the CSharpBeginner tutorial project.
+* [Basics and C# Coding](https://doc.stride3d.net/latest/en/tutorials/index.html)
 * [Tutorials by Manio143](https://www.youtube.com/playlist?list=PL3KxSbsaNqqvlio_mwy0CIMZcYQugcRIc)
 
 ## Entity Component
