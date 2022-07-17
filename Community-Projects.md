@@ -34,6 +34,7 @@ This page provides a consolidated list of user-created, community-driven project
   * TR.Stride.Ocean - Ocean Water rendering
   * TR.Stride.Terrain- Height Map Terrain
   * TR.Stride.Gameplay - Manage savegames
+* [UnrealMotion](https://github.com/ykafia/UnrealMotion) - Unreal engine motion blur for Stride
 
 ## Physics
 * [XenkoByteSized](https://github.com/profan/XenkoByteSized) - Vehicle Scene
