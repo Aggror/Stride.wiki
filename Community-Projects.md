@@ -65,7 +65,7 @@ This page provides a consolidated list of user-created, community-driven project
 * [XenkoWindowFromCode](https://github.com/microdee/xenko-window-from-code) - Launch a game window from code only
 
 ## Networking
-* [ClientServerSample](https://github.com/xen2/Xenko.ClientServerSample) - Headless server (Physics only, no game tick loop)
+* [ClientServerSample](https://github.com/Ethereal77/Stride.ClientServerSample) - Headless server (Physics only, no game tick loop)
 * [Stride.Networking.Simple](https://github.com/manio143/Stride.Networking.Simple) - Asynchronous NetworkScript example for client-server communication
 
 ## Assets
