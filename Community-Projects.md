@@ -88,6 +88,7 @@ This page provides a consolidated list of user-created, community-driven project
 * [TurnBasedBattleSim](https://github.com/jayrulez/TurnBasedBattleSim)
 * [Harrowing Flight](https://forums.xenko.com/t/harrowing-flight-student-game-project/1823) - Student Game Project
 * [Glasses](https://globalgamejam.org/2019/games/glasses) - Global Game Jam Entry
+* [vvvv showcase](https://visualprogramming.net/#Showcase) - Many large-scale interactive media projects made with vvvv
 
 ## Unofficial Lists
 * [Awesome-Stride](https://github.com/Doprez/Awesome-Stride) - A list curated by Doprez for a collection of unverified Stride resources
