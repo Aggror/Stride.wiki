@@ -1,9 +1,10 @@
 # Getting Started Questions
 
-* [How to create a mesh in code?](https://gamedev.stackexchange.com/questions/182379/how-to-create-a-mesh-in-code)
+* [How to create a mesh or model in code?](https://github.com/stride3d/stride/discussions/1041)
 * [[How to source debug Stride while working on a game?|Setting-Up-Source-Debugging-in-VS]]
 * [[How does C# garbage collection affect Stride and my game?|On-Garbage-Collection]]
 * [[What does the Stride Visual Studio Plugin Do?|Visual-Studio-Plugin]]
+* [[Is there a dependency diagram of the code base?|Dependency-Graph]]
 
 # Detailed Stride Engine Questions
 
