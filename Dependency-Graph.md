@@ -6,5 +6,3 @@ Right-click to open the images in a larger view.
 ### Stride.Core Methods
 ![DependencyGraphSnapshot-Stride Core-Methods](https://github.com/stride3d/stride/assets/1094716/c4b405a3-8ffd-47b4-8ac0-4ff6d361085d)
 ![DependencyGraphSnapshot-Stride Core-2-Methods](https://github.com/stride3d/stride/assets/1094716/5ca4ff36-10be-4b78-bd2d-559da1df05f9)
-
-
